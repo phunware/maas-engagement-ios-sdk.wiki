@@ -1,1 +1,2 @@
-* [v4.0.0 integration guide](https://github.com/phunware/maas-engagement-ios-sdk/wiki/PWEngagement-v4.x-Integration-Guide)
+* [v4.x integration guide](https://github.com/phunware/maas-engagement-ios-sdk/wiki/v4.x-Integration-Guide)
+* [v4.x general questions](https://github.com/phunware/maas-engagement-ios-sdk/wiki/v4.x-general-questions)
